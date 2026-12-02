@@ -1,0 +1,2 @@
+// Paste the deployed Google Apps Script Web App URL ending in /exec.
+window.RSVP_CONFIG = { apiUrl: "https://script.google.com/macros/s/AKfycbxCkXXk2fqUsHSLW8wJlUsHanPfZtD34IjIJfrlLX_hvxlWTP_waQaXYuuRJno6_v3zdw/exec" };
