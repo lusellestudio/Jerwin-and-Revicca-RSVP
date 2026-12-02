@@ -37,6 +37,8 @@ $("rsvpForm").addEventListener("submit",async e=>{
  $("rsvpPanel").classList.add("hidden");$("searchForm").classList.add("hidden");$("searchResults").innerHTML="";$("searchStatus").textContent="";
  $("confirmationText").textContent=attendance==="Attending"?`Thank you, ${selectedGuest.name}! We recorded ${seats} attending guest(s).`:`Thank you for letting us know, ${selectedGuest.name}. You will be missed.`;
  $("confirmation").classList.remove("hidden");
+ // Give guests time to read the thank-you message, then return them to the Canva wedding website.
+ setTimeout(() => { window.location.href = "https://lusellestudio.my.canva.site/jerwin-and-revicca"; }, 3000);
  }catch(err){setStatus($("submitStatus"),err.message,true)}finally{btn.disabled=false;btn.textContent="Confirm Attendance"}
 });
 $("startOver").addEventListener("click",()=>{$("confirmation").classList.add("hidden");$("searchForm").classList.remove("hidden");$("guestSearch").value="";$("guestSearch").focus();selectedGuest=null});
